@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Tropic Kart</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+
+  <section id="hud-top-left" class="panel">
+    <div id="lap-line">LAP 1/3</div>
+    <div id="pos-line">POS 8/8</div>
+    <div id="time-line">TIME 0:00.0</div>
+  </section>
+
+  <section id="hud-top-right" class="panel">
+    <canvas id="minimap" width="190" height="150"></canvas>
+    <div id="map-label">PELICAN BAY CIRCUIT</div>
+  </section>
+
+  <section id="item-slot" class="panel">
+    <div id="item-icon">?</div>
+    <div>
+      <div id="item-name">NO ITEM</div>
+      <div id="item-hint">SPACE = USE ITEM</div>
+    </div>
+  </section>
+
+  <section id="speed-box" class="panel">
+    <span id="speed-num">0</span><span id="speed-unit"> km/h</span>
+    <div id="boost-bar"><div id="boost-fill"></div></div>
+    <div id="drift-label">SHIFT = DRIFT</div>
+  </section>
+
+  <div id="center-banner"></div>
+  <div id="toast"></div>
+
+  <section id="menu">
+    <h1>TURBO TROPIC KART</h1>
+    <p class="tagline">8 karts &middot; 3 laps &middot; turbo, shields &amp; oil slicks</p>
+    <button id="start-btn" type="button">START RACE</button>
+    <p class="controls">WASD / arrows drive &middot; SPACE use item &middot; SHIFT drift for boost<br>
+    Mouse drag looks around &middot; wheel zooms &middot; R restart &middot; P pause &middot; M mute</p>
+  </section>
+
+  <section id="finish-panel" hidden>
+    <h2 id="finish-title">FINISH!</h2>
+    <ol id="finish-list"></ol>
+    <button id="again-btn" type="button">RACE AGAIN</button>
+  </section>
+
+  <nav id="corner-btns">
+    <button id="pause-btn" type="button">PAUSE</button>
+    <button id="restart-btn" type="button">RESTART</button>
+    <button id="mute-btn" type="button">SOUND ON</button>
+  </nav>
+</main>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
